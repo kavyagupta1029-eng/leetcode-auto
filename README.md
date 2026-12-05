@@ -22,6 +22,7 @@ My daily LeetCode solutions in C++ auto saved
 | [0525-contiguous-array](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0974-subarray-sums-divisible-by-k) |
+| [0997-find-the-town-judge](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0997-find-the-town-judge) |
 | [2596-check-knight-tour-configuration](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/2596-check-knight-tour-configuration) |
 | [3875-construct-uniform-parity-array-i](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/3875-construct-uniform-parity-array-i) |
 ## Hash Table
@@ -40,6 +41,7 @@ My daily LeetCode solutions in C++ auto saved
 | [0560-subarray-sum-equals-k](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0567-permutation-in-string) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0974-subarray-sums-divisible-by-k) |
+| [0997-find-the-town-judge](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0997-find-the-town-judge) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -203,6 +205,7 @@ My daily LeetCode solutions in C++ auto saved
 ## Graph Theory
 |  |
 | ------- |
+| [0997-find-the-town-judge](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0997-find-the-town-judge) |
 | [1791-find-center-of-star-graph](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
