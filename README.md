@@ -89,12 +89,14 @@ My daily LeetCode solutions in C++ auto saved
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0841-keys-and-rooms](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0841-keys-and-rooms) |
 | [1971-find-if-path-exists-in-graph](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/1971-find-if-path-exists-in-graph) |
 | [2596-check-knight-tour-configuration](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/2596-check-knight-tour-configuration) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0841-keys-and-rooms](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0841-keys-and-rooms) |
 | [1971-find-if-path-exists-in-graph](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/1971-find-if-path-exists-in-graph) |
 | [2596-check-knight-tour-configuration](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/2596-check-knight-tour-configuration) |
 ## Simulation
@@ -205,6 +207,7 @@ My daily LeetCode solutions in C++ auto saved
 ## Graph Theory
 |  |
 | ------- |
+| [0841-keys-and-rooms](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0841-keys-and-rooms) |
 | [0997-find-the-town-judge](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0997-find-the-town-judge) |
 | [1791-find-center-of-star-graph](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/1971-find-if-path-exists-in-graph) |
