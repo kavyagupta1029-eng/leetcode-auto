@@ -90,6 +90,7 @@ My daily LeetCode solutions in C++ auto saved
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0841-keys-and-rooms) |
 | [1971-find-if-path-exists-in-graph](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/1971-find-if-path-exists-in-graph) |
 | [2596-check-knight-tour-configuration](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/2596-check-knight-tour-configuration) |
@@ -98,6 +99,7 @@ My daily LeetCode solutions in C++ auto saved
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0841-keys-and-rooms) |
 | [1971-find-if-path-exists-in-graph](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/1971-find-if-path-exists-in-graph) |
 | [2596-check-knight-tour-configuration](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/2596-check-knight-tour-configuration) |
@@ -122,6 +124,7 @@ My daily LeetCode solutions in C++ auto saved
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0128-longest-consecutive-sequence) |
 | [0547-number-of-provinces](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0785-is-graph-bipartite) |
 | [1971-find-if-path-exists-in-graph](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/1971-find-if-path-exists-in-graph) |
 ## Divide and Conquer
 |  |
@@ -211,8 +214,17 @@ My daily LeetCode solutions in C++ auto saved
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0841-keys-and-rooms) |
 | [0997-find-the-town-judge](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0997-find-the-town-judge) |
 | [1791-find-center-of-star-graph](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/1971-find-if-path-exists-in-graph) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
