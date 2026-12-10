@@ -23,6 +23,7 @@ My daily LeetCode solutions in C++ auto saved
 | [0560-subarray-sum-equals-k](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0997-find-the-town-judge](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0997-find-the-town-judge) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/1091-shortest-path-in-binary-matrix) |
 | [2596-check-knight-tour-configuration](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/2596-check-knight-tour-configuration) |
 | [3875-construct-uniform-parity-array-i](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/3875-construct-uniform-parity-array-i) |
 ## Hash Table
@@ -70,6 +71,7 @@ My daily LeetCode solutions in C++ auto saved
 | ------- |
 | [0036-valid-sudoku](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0037-sudoku-solver) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/1091-shortest-path-in-binary-matrix) |
 | [2596-check-knight-tour-configuration](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/2596-check-knight-tour-configuration) |
 ## String
 |  |
@@ -101,6 +103,7 @@ My daily LeetCode solutions in C++ auto saved
 | [0547-number-of-provinces](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0841-keys-and-rooms) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1971-find-if-path-exists-in-graph](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/1971-find-if-path-exists-in-graph) |
 | [2596-check-knight-tour-configuration](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/2596-check-knight-tour-configuration) |
 ## Simulation
