@@ -14,6 +14,7 @@ My daily LeetCode solutions in C++ auto saved
 | [0078-subsets](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0090-subsets-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0128-longest-consecutive-sequence) |
+| [0200-number-of-islands](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0209-minimum-size-subarray-sum) |
 | [0347-top-k-frequent-elements](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0347-top-k-frequent-elements) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -72,6 +73,7 @@ My daily LeetCode solutions in C++ auto saved
 | ------- |
 | [0036-valid-sudoku](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0037-sudoku-solver) |
+| [0200-number-of-islands](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0463-island-perimeter) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/1091-shortest-path-in-binary-matrix) |
 | [2596-check-knight-tour-configuration](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/2596-check-knight-tour-configuration) |
@@ -93,6 +95,7 @@ My daily LeetCode solutions in C++ auto saved
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0200-number-of-islands](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0463-island-perimeter) |
 | [0547-number-of-provinces](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0785-is-graph-bipartite) |
@@ -103,6 +106,7 @@ My daily LeetCode solutions in C++ auto saved
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0200-number-of-islands](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0463-island-perimeter) |
 | [0547-number-of-provinces](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0785-is-graph-bipartite) |
@@ -130,6 +134,7 @@ My daily LeetCode solutions in C++ auto saved
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0128-longest-consecutive-sequence) |
+| [0200-number-of-islands](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0785-is-graph-bipartite) |
 | [1971-find-if-path-exists-in-graph](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/1971-find-if-path-exists-in-graph) |
