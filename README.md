@@ -24,6 +24,7 @@ My daily LeetCode solutions in C++ auto saved
 | [0525-contiguous-array](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0560-subarray-sum-equals-k) |
 | [0695-max-area-of-island](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0695-max-area-of-island) |
+| [0721-accounts-merge](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0721-accounts-merge) |
 | [0909-snakes-and-ladders](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0909-snakes-and-ladders) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0997-find-the-town-judge](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0997-find-the-town-judge) |
@@ -45,6 +46,7 @@ My daily LeetCode solutions in C++ auto saved
 | [0525-contiguous-array](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0567-permutation-in-string) |
+| [0721-accounts-merge](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0721-accounts-merge) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0997-find-the-town-judge](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0997-find-the-town-judge) |
 ## Prefix Sum
@@ -91,6 +93,7 @@ My daily LeetCode solutions in C++ auto saved
 | [0438-find-all-anagrams-in-a-string](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0451-sort-characters-by-frequency) |
 | [0567-permutation-in-string](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0567-permutation-in-string) |
+| [0721-accounts-merge](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0721-accounts-merge) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -106,6 +109,7 @@ My daily LeetCode solutions in C++ auto saved
 | [0547-number-of-provinces](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0695-max-area-of-island) |
+| [0721-accounts-merge](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0721-accounts-merge) |
 | [0785-is-graph-bipartite](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0841-keys-and-rooms) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
@@ -122,6 +126,7 @@ My daily LeetCode solutions in C++ auto saved
 | [0547-number-of-provinces](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0695-max-area-of-island) |
+| [0721-accounts-merge](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0721-accounts-merge) |
 | [0785-is-graph-bipartite](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0841-keys-and-rooms) |
 | [0909-snakes-and-ladders](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0909-snakes-and-ladders) |
@@ -153,6 +158,7 @@ My daily LeetCode solutions in C++ auto saved
 | [0547-number-of-provinces](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0695-max-area-of-island) |
+| [0721-accounts-merge](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0721-accounts-merge) |
 | [0785-is-graph-bipartite](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0785-is-graph-bipartite) |
 | [1971-find-if-path-exists-in-graph](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/1971-find-if-path-exists-in-graph) |
 ## Divide and Conquer
@@ -165,6 +171,7 @@ My daily LeetCode solutions in C++ auto saved
 | [0347-top-k-frequent-elements](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0451-sort-characters-by-frequency) |
 | [0455-assign-cookies](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0455-assign-cookies) |
+| [0721-accounts-merge](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0721-accounts-merge) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
