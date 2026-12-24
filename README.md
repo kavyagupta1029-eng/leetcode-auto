@@ -107,6 +107,7 @@ My daily LeetCode solutions in C++ auto saved
 | [0695-max-area-of-island](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0695-max-area-of-island) |
 | [0785-is-graph-bipartite](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0841-keys-and-rooms) |
+| [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [1971-find-if-path-exists-in-graph](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/1971-find-if-path-exists-in-graph) |
 | [2596-check-knight-tour-configuration](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/2596-check-knight-tour-configuration) |
 ## Breadth-First Search
@@ -123,6 +124,7 @@ My daily LeetCode solutions in C++ auto saved
 | [0841-keys-and-rooms](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0841-keys-and-rooms) |
 | [0909-snakes-and-ladders](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0909-snakes-and-ladders) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [1971-find-if-path-exists-in-graph](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/1971-find-if-path-exists-in-graph) |
 | [2596-check-knight-tour-configuration](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/2596-check-knight-tour-configuration) |
 ## Simulation
@@ -243,6 +245,7 @@ My daily LeetCode solutions in C++ auto saved
 | [0785-is-graph-bipartite](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0841-keys-and-rooms) |
 | [0997-find-the-town-judge](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0997-find-the-town-judge) |
+| [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [1791-find-center-of-star-graph](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Coloring
