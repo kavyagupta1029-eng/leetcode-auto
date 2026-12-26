@@ -106,6 +106,7 @@ My daily LeetCode solutions in C++ auto saved
 | [0207-course-schedule](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0210-course-schedule-ii) |
 | [0463-island-perimeter](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0463-island-perimeter) |
+| [0543-diameter-of-binary-tree](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0695-max-area-of-island) |
@@ -233,10 +234,12 @@ My daily LeetCode solutions in C++ auto saved
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0543-diameter-of-binary-tree](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0543-diameter-of-binary-tree](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0543-diameter-of-binary-tree) |
 ## Greedy
 |  |
 | ------- |
@@ -280,4 +283,8 @@ My daily LeetCode solutions in C++ auto saved
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0207-course-schedule) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
