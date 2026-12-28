@@ -102,6 +102,7 @@ My daily LeetCode solutions in C++ auto saved
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0199-binary-tree-right-side-view](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0210-course-schedule-ii) |
@@ -121,6 +122,7 @@ My daily LeetCode solutions in C++ auto saved
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0199-binary-tree-right-side-view](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0210-course-schedule-ii) |
@@ -234,11 +236,13 @@ My daily LeetCode solutions in C++ auto saved
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0199-binary-tree-right-side-view](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0199-binary-tree-right-side-view) |
 | [0543-diameter-of-binary-tree](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0199-binary-tree-right-side-view](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0199-binary-tree-right-side-view) |
 | [0543-diameter-of-binary-tree](https://github.com/kavyagupta1029-eng/leetcode-auto/tree/master/0543-diameter-of-binary-tree) |
 ## Greedy
 |  |
